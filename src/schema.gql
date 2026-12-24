@@ -1,0 +1,77 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+"""
+A date-time string at UTC, such as 2019-12-03T09:54:33Z, compliant with the date-time format.
+"""
+scalar DateTime
+
+type PaginateProductResponse {
+  docs: [oneProductResponse!]!
+  pages: Int
+  size: Int
+}
+
+enum ProviderEnum {
+  GOOGLE
+  SYSTEM
+}
+
+type Query {
+  allProducts(page: Float = 1, search: String, size: Float = 5): PaginateProductResponse!
+}
+
+enum RoleEnum {
+  ADMIN
+  USER
+}
+
+type oneProductResponse {
+  _id: ID!
+  brandId: ID!
+  categoryId: ID!
+  createdAt: DateTime!
+  createdBy: oneUserResponse!
+  deletedAt: DateTime
+  description: String!
+  discountPercent: Float!
+  finalPrice: Float!
+  image: String!
+  name: String!
+  notifyUsers: [ID!]
+  originalPrice: Float!
+  rating: Float
+  restoredAt: DateTime
+  salePrice: Float!
+  slug: String!
+  soldItems: Int!
+  stock: Int!
+  subImages: [String!]
+  updatedAt: DateTime!
+  updatedBy: ID
+}
+
+type oneUserResponse {
+  DOB: DateTime
+  _id: ID!
+  changeCredientialsTime: DateTime
+  confirmEmail: DateTime
+  coverImages: [String!]
+  createdAt: DateTime!
+  deletedAt: DateTime
+  email: String!
+  firstName: String!
+  gallery: [String!]
+  gender: String
+  lang: String
+  lastName: String!
+  password: String!
+  phone: String
+  profileImage: String
+  provider: ProviderEnum
+  restoredAt: DateTime
+  role: RoleEnum
+  updatedAt: DateTime
+  username: String
+}
