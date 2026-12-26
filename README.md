@@ -8,7 +8,7 @@ The API has **30 endpoints across 10 modules**.
 
 ## Features
 
-### Authentication and Authorization
+### Authentication and Authorization 
 - JWT access and refresh tokens
 - Role-based access control (RBAC)
 - Google sign-in
